@@ -2,7 +2,7 @@ bitsy 3d hack allows you to use ⊿ wedges⊿ to add variety to your scene
 1. add '#mesh(wedge)' to the drawing's name to specify that it should use wedge model when displayed in 3d
 2. add '#r(_x_,_y_,_z_)' tag to rotate the wedge - the default wedge mesh is positioned on the floor and faces left with its slanted side
 
-there could be be 12 and more variations of how wedges could be rotated, and it can be hard to work with them in the bitsy editor because all would appear as square tiles.
+there could be be 12 and more variations of how wedges could be rotated, and it can be hard to work with them, because all would still appear as square tiles in the bitsy editor.
 to make working with wedges easier, you can use [replace drawing hack](ADD LINK).
 this way you cand give them descriptive drawings that would indicate how they are going to be rotated in 3d, and then specify what drawings you want to use to actually render them in-game.
 
