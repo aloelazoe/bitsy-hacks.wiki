@@ -7,7 +7,7 @@ to make working with wedges easier, you can use [replace drawing hack](https://g
 this way you cand give them descriptive drawings that would indicate how they are going to be rotated in 3d, and then specify what drawings you want to use to actually render them in-game.
 
 here is a game data chunk with [12 descriptive wedge drawings](https://gist.github.com/aloelazoe/9d02711a649d241d1e78f8d5e4beb9d7) to use with [3d hack](https://github.com/aloelazoe/bitsy-hacks/blob/master/dist/3d.js) and [replace drawing hack](https://github.com/aloelazoe/bitsy-hacks/blob/master/dist/replace-drawing.js)
-just paste it into you game data to use in your bitsy game (add, don't replace existing data). paset everything to have all 12,
+just paste it into you game data to use in your bitsy game (add, don't replace existing data). paste everything to have all 12 variations,
 or just take a look and pick particular wedges you would like to use.
 these wedges are all going to use 'TIL a' (as it is called in bitsy data) as their texture in 3d,
 you can use text editor to search-replace '#draw(TIL,a)' to set another drawing you would like to use as a texture on wedges.
