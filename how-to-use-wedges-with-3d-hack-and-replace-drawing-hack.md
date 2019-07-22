@@ -1,4 +1,4 @@
-bitsy 3d hack allows you to use ⊿ wedges⊿ to add variety to your scene
+bitsy [3d hack](https://github.com/aloelazoe/bitsy-hacks/blob/master/dist/3d.js) allows you to use ⊿ wedges⊿ to add variety to your scene
 1. add '#mesh(wedge)' to the drawing's name to specify that it should use wedge model when displayed in 3d
 2. add '#r(_x_,_y_,_z_)' tag to rotate the wedge - the default wedge mesh is positioned on the floor and faces left with its slanted side
 
